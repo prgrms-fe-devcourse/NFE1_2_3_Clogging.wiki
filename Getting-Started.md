@@ -23,22 +23,27 @@
 blog-platform/
 │
 ├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── post/
+│   │   │   └── [id]/
+│   │   │       └── page.tsx
+│   │   ├── user/
+│   │   │   └── [username]/
+│   │   │       └── page.tsx
+│   │   └── admin/
+│   │       └── page.tsx
 │   ├── components/
-│   │   ├── Layout.tsx
 │   │   ├── Header.tsx
 │   │   ├── UserProfile.tsx
-│   │   ├── PostGrid.tsx
-│   │   ├── PostCard.tsx
+│   │   ├── PostList.tsx
+│   │   ├── PostItem.tsx
 │   │   ├── SearchBar.tsx
 │   │   └── ThemeToggle.tsx
 │   ├── hooks/
 │   │   ├── usePosts.ts
 │   │   └── useUser.ts
-│   ├── pages/
-│   │   ├── _app.tsx
-│   │   ├── index.tsx
-│   │   ├── [username].tsx
-│   │   └── post/[id].tsx
 │   ├── store/
 │   │   └── index.ts
 │   ├── utils/
@@ -49,9 +54,6 @@ blog-platform/
 ├── public/
 │   └── images/
 │       └── logo.png
-│
-├── styles/
-│   └── globals.css
 │
 ├── .env.local
 ├── .eslintrc.js
