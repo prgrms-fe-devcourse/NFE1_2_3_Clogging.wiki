@@ -1,4 +1,4 @@
-# 🍁Clogging🍂
+# [🍁Home🍂](Home)
 
 ## Clogging log
   *  [24.10.17 회의](2024.10.17)
