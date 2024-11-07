@@ -3,6 +3,8 @@
 ## Clogging log
   *  [24.10.17 회의](2024.10.17)
   *  [24.10.22 회의](2024.10.17)
+  *  [요구사항 명세서](요구사항명세서)
+
  
 ## Convention
 - [Convention](Convention)
