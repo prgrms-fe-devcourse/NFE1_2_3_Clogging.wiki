@@ -9,4 +9,5 @@
 ## Convention
 - [Convention](Convention)
 ## 기술 log
+- [프로젝트 환경세팅](프로젝트setting)
 - [트러블슈팅](트러블슈팅)
