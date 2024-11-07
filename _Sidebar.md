@@ -4,6 +4,6 @@
   - [24.10.22 회의](2024.10.17)
  
 ## Convention
--[Convention](Convention)
+- [Convention](Convention)
 ## 기술 log
 - [트러블슈팅](트러블슈팅)
